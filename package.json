@@ -1,8 +1,8 @@
 {
   "name": "canopy-zh-cn",
-  "version": "1.6.5",
+  "version": "1.6.6",
   "private": true,
-  "description": "Canopy 简体中文本地化维护版，基于 ForestOfLight/Canopy v1.6.3",
+  "description": "Canopy 简体中文本地化维护版，基于 ForestOfLight/Canopy v1.6.4",
   "type": "module",
   "license": "MIT",
   "author": {

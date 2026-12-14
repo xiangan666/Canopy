@@ -1,8 +1,31 @@
 # 更新日志
 
-本文件记录本地化维护版的用户可见变更，采用 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 分类。版本遵循 SemVer；本仓库的文档、构建与维护改动也发布 PATCH 版本。上游基线仍为 Canopy v1.6.3。
+本文件记录本地化维护版的用户可见变更，采用 [Keep a Changelog 1.1.0](https://keepachangelog.com/en/1.1.0/) 分类。版本遵循 SemVer；本仓库的文档、构建与维护改动也发布 PATCH 版本。上游基线为 Canopy v1.6.4。
 
 ## [Unreleased]
+
+## [1.6.6] - 2026-12-15
+
+### Added
+
+- 同步上游 v1.6.4 的虚拟容器实现：`/peek [target]` 直接打开可编辑的镜像容器，新增 `/peekdisplay` 设置 InfoDisplay 的搜索高亮词；容器界面保持同步，关闭时清空虚拟容器内容。
+- `/simmap` 改为带实时预览的表单，可设置半径、跟随当前位置或固定维度与 X/Z，并发送到 InfoDisplay 或输出到聊天栏。
+- InfoDisplay 的 `peekInventory` 规则会在潜影盒等容器物品后显示已用格数与总格数。
+- 中文语言包新增 `/peekdisplay`、`/simmap` 表单和搜索高亮相关的 14 条翻译，共 609 个键。
+
+### Changed
+
+- 上游基线由 v1.6.3 更新至 v1.6.4；目标版本更新为 Minecraft 1.26.70.3，最低引擎版本更新为 `[1, 26, 70]`。
+- 脚本模块依赖更新为 `@minecraft/server` `2.13.0-beta` 与 `@minecraft/server-ui` `2.5.0-beta`，并保留 `@minecraft/debug-utilities` 与 `@minecraft/server-gametest` 的声明。
+- 玩家坐下改用 `Entity.startPassengerOfBlock`，站起时返回坐下位置；移除 `canopy:rideable` 及旧版实体物品栏代理相关实体。
+- 快捷填充不再把潜影盒放入潜影盒，`/peek` 打开的镜像容器也会拒绝嵌套潜影盒；`/peek` 与 `/peekdisplay` 拆分后的中文帮助和提示已同步。
+- 更新安装、架构、发布与故障排查文档中的版本、脚本数量和接口说明。
+
+### Fixed
+
+- 同步上游修复：`/pos` 查询其他玩家或自定义维度、末地位置时正确显示维度与相对坐标。
+- 同步上游修复：`creativeNoTileDrops` 的生成条件判断不再因逗号表达式误删物品以外的实体。
+- 修复 `canopy:spawn test` 重置提示引用不存在的语言键的问题，改用已有的 actionbar 文本，避免游戏中显示原始键名。
 
 ## [1.6.5] - 2026-11-15
 
@@ -43,5 +66,6 @@
 
 此前工作目录未维护 Git 标签与 GitHub Releases，因此不为历史工作版本虚构发布日期或 Release 链接。
 
-[Unreleased]: https://github.com/xiangan666/Canopy/compare/v1.6.5...HEAD
+[Unreleased]: https://github.com/xiangan666/Canopy/compare/v1.6.6...HEAD
+[1.6.6]: https://github.com/xiangan666/Canopy/releases/tag/v1.6.6
 [1.6.5]: https://github.com/xiangan666/Canopy/releases/tag/v1.6.5

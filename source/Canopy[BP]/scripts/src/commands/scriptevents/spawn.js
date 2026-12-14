@@ -15,7 +15,7 @@ function resetSpawnCounters(sourceName) {
     if (worldSpawns === null)
         return broadcastActionBar({ translate: 'commands.spawn.tracking.no' });
     worldSpawns.reset();
-    broadcastActionBar({ translate: 'commands.spawn.tracking.reset.success.actionbar', with: [sourceName] });
+    broadcastActionBar({ translate: 'commands.spawn.tracking.test.success.actionbar', with: [sourceName] });
 }
 
 function printTrackingStatus() {

@@ -1,6 +1,6 @@
 # Canopy 简体中文本地化包
 
-本发行包基于 ForestOfLight 的 Canopy v1.6.3。原作者为 ForestOfLight，中文本地化维护者为相安（3199912548@qq.com），按随包 MIT 许可证分发。完整项目说明、源码及更新记录见 <https://github.com/xiangan666/Canopy>。
+本发行包基于 ForestOfLight 的 Canopy v1.6.4。原作者为 ForestOfLight，中文本地化维护者为相安（3199912548@qq.com），按随包 MIT 许可证分发。完整项目说明、源码及更新记录见 <https://github.com/xiangan666/Canopy>。
 
 用《我的世界》国际基岩版打开 `.mcaddon`，在世界设置中同时启用行为包和资源包，并使用简体中文。清单要求最低引擎版本为 `[1, 26, 60]`；脚本依赖多个 Beta API，需与这些 API 相匹配的客户端或服务端，并启用相应实验选项。最低版本号本身不能保证任意后续稳定版可运行。
 

@@ -89,7 +89,7 @@ try {
     [System.IO.File]::WriteAllText($checksumPath, ($checksums -join "`n") + "`n", [System.Text.UTF8Encoding]::new($false))
     $assets = @($distributions) + @(Get-Item -LiteralPath $checksumPath)
     $notesPath = Join-Path $dist 'release-notes.md'
-    $notes = "Canopy $($package.version) 简体中文维护版，基于上游 v1.6.3。提供可导入扩展包、完整源码和 SHA-256 摘要。`n`n" +
+    $notes = "Canopy $($package.version) 简体中文维护版，基于上游 v1.6.4。提供可导入扩展包、完整源码和 SHA-256 摘要。`n`n" +
         $match.Groups[1].Value.Trim() + "`n`n" +
         "安装与升级：https://github.com/$Repository/blob/$Tag/docs/installation.md`n`n" +
         "测试边界：https://github.com/$Repository/blob/$Tag/docs/testing.md`n`n" +

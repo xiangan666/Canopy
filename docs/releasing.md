@@ -2,7 +2,7 @@
 
 ## 事实源与权限
 
-目标仓库为公开的 [xiangan666/Canopy](https://github.com/xiangan666/Canopy)，默认分支 `main`。`package.json` 是本地化维护版的版本事实源；清单和脚本版本由 `tools/sync-version.mjs` 同步，`package-lock.json` 由 npm 管理。上游基线仍为 1.6.3。
+目标仓库为公开的 [xiangan666/Canopy](https://github.com/xiangan666/Canopy)，默认分支 `main`。`package.json` 是本地化维护版的版本事实源；清单和脚本版本由 `tools/sync-version.mjs` 同步，`package-lock.json` 由 npm 管理。上游基线为 1.6.4。
 
 维护者使用 Windows、受支持的 Node.js / npm、PowerShell 7、Git 与 [GitHub CLI](https://cli.github.com/)，并使用已有登录态。不要将令牌写入仓库或命令日志。GitHub Actions 默认 `contents: read`，只有发布 job 使用 `contents: write`；工作流中的远程 Actions 固定到核实过的完整提交 SHA，Dependabot 负责提出后续更新。
 
@@ -60,13 +60,13 @@ CI 失败时修复根因并重跑受影响检查；不要降低门槛。首次�
 在 Actions 的 Release 页面选择 Run workflow，输入已存在的标签，可以恢复该标签的发布。也可用 PowerShell 和 GitHub CLI：
 
 ```powershell
-gh workflow run release.yml -f tag=v1.6.5
+gh workflow run release.yml -f tag=v1.6.6
 ```
 
 本地诊断或明确需要恢复时，可在已经检出的干净标签上调用同一个入口，而不是另建第二套发布流程：
 
 ```powershell
-pwsh -NoProfile -File .\tools\publish.ps1 -Tag v1.6.5
+pwsh -NoProfile -File .\tools\publish.ps1 -Tag v1.6.6
 ```
 
 资产核对不符时保持草稿并排查，不将草稿描述为正式版本。已发布版本的问题通过下一个版本修复，不删除历史、不重用同名标签。远程标签存在但需要更换候选时，应保留标签并选择新的版本，不能强制改写。

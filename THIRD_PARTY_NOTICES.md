@@ -4,7 +4,7 @@
 
 | 组件 | 位置 | 来源与许可 |
 | --- | --- | --- |
-| Canopy | `source/Canopy[BP]`、`source/Canopy[RP]` | 基于 [ForestOfLight/Canopy](https://github.com/ForestOfLight/Canopy) v1.6.3；MIT，Copyright (c) 2024 ForestOfLight。根目录与两个包中的 LICENSE 保留原文。 |
+| Canopy | `source/Canopy[BP]`、`source/Canopy[RP]` | 基于 [ForestOfLight/Canopy](https://github.com/ForestOfLight/Canopy) v1.6.4；MIT，Copyright (c) 2024 ForestOfLight。根目录与两个包中的 LICENSE 保留原文。 |
 | 简体中文本地化 | 语言资源、原有中文反馈和本仓库维护文档 | 相安，2026；根目录 LICENSE 含中文本地化版权声明，MIT。 |
 | jsep | `source/Canopy[BP]/scripts/lib/jsep/` | v1.4.0 ESM 构建；[上游固定版本](https://github.com/EricSmekens/jsep/tree/v1.4.0)，MIT，Copyright (c) 2013 Stephen Oney。原始许可已补充到该目录的 LICENSE。 |
 | MCBE-IPC | `source/Canopy[BP]/scripts/lib/MCBE-IPC/` | `ipc.js` 文件头自带完整 MIT 许可，Copyright (c) 2025 OmniacDev；保留该声明。现有文件未记录独立版本号，因此不填写推测版本。 |

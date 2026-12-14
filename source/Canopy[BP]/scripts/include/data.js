@@ -88,6 +88,7 @@ export const meleeMobs = [
     'ender_dragon',
     'enderman',
     'endermite',
+    'frostbite',
     'fox',
     'goat',
     'guardian',
